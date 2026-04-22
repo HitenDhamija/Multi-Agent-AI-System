@@ -18,11 +18,11 @@ const MessageBubble: React.FC<MessageBubbleProps> = ({ message, isStreaming }) =
       <div className={`flex ${type === 'user' ? 'flex-row-reverse' : 'flex-row'} items-start gap-3 max-w-2xl`}>
         <Avatar
           size={40}
-          className={`${type === 'user' ? 'bg-blue-500' : 'bg-gray-500'} text-white`}
+          className={`${type === 'user' ? 'bg-gradient-to-br from-blue-500 to-cyan-500' : 'bg-gradient-to-br from-purple-600 to-blue-600'} text-white`}
         >
           {type === 'user' ? <UserOutlined /> : <RobotOutlined />}
         </Avatar>
-        <div className={`p-3 rounded-lg ${type === 'user' ? 'bg-blue-50' : 'bg-gray-50'} flex-1`}>
+        <div className={`p-3 rounded-lg shadow-sm ${type === 'user' ? 'bg-gradient-to-r from-cyan-50 to-blue-50 border border-cyan-200' : 'bg-gradient-to-r from-gray-50 to-slate-50 border border-gray-200'} flex-1`}>
           {type === 'ai' && isStreaming && content === '' ? (
             toolCall ? <div><Spin size="small" /> invoking tool...</div> : <Spin size="small" />
           ) : (

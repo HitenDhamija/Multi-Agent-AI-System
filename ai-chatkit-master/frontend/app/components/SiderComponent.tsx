@@ -35,8 +35,8 @@ const SiderComponent: React.FC<SiderComponentProps> = ({
       width={200}
     >
       {!collapsed && (
-        <div className="logo flex items-center justify-center h-16 text-white text-lg">
-          AI-CHATKIT
+        <div className="logo flex items-center justify-center h-16 text-white text-xl font-bold bg-gradient-to-r from-purple-600 to-blue-600">
+          🤖 NeuralChat
         </div>
       )}
       <NewChatButton collapsed={collapsed} onClick={handlerNewChat} />

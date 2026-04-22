@@ -123,17 +123,17 @@ export default function RootLayout({ children }: { children: any }) {
               }}
             />
             <Layout>
-              <Header className="bg-white p-0 flex flex-nowrap">
+              <Header className="bg-gradient-to-r from-purple-600 to-blue-600 p-0 flex flex-nowrap shadow-lg">
                 <BarsOutlined
                   onClick={() => setCollapsed(!collapsed)}
-                  className="ml-4 text-xl"
+                  className="ml-4 text-xl text-white cursor-pointer hover:opacity-80 transition"
                 />
                 <div className="flex items-center ml-8 flex-none shrink-0">
-                  <span className="text-base">AI-Agent:</span>
+                  <span className="text-base text-white font-semibold">🤖 Select AI Agent:</span>
                   <AgentSelector value={agentId} onChange={selectAgent} />
                 </div>
               </Header>
-              <Content className="m-4 p-6 bg-white min-h-[calc(100vh-120px)]">
+              <Content className="m-4 p-6 bg-white min-h-[calc(100vh-120px)] rounded-lg shadow-lg">
                   {children}
               </Content>
             </Layout>

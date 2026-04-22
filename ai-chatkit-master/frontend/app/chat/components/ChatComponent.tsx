@@ -80,10 +80,12 @@ const ChatComponent: React.FC<ChatComponentProps> = ({
     <div className="h-full">
       <div className="chat-messages overflow-y-auto p-4 h-[calc(100vh-280px)]">
         {messages.length === 0 && (
-          <div className="flex flex-col justify-center items-center min-h-full text-gray-600 space-y-2">
-            <div className="text-2xl font-medium">Welcome to use the AI ChatKit</div>
-            <div className="text-base">
-            You can start typing your questions now and I'll be here to help you!            </div>
+          <div className="flex flex-col justify-center items-center min-h-full text-gray-600 space-y-4">
+            <div className="text-4xl font-bold bg-gradient-to-r from-purple-600 to-blue-600 bg-clip-text text-transparent">Welcome to NeuralChat</div>
+            <div className="text-base text-gray-500 max-w-md text-center">
+              An intelligent multi-agent AI system powered by cutting-edge language models. Start a conversation and let our AI assistants help you!
+            </div>
+            <div className="text-sm text-gray-400 mt-4">💡 Try asking questions about your business, data, or anything else!</div>
           </div>
         )}
         {messages.map((msg) => (
